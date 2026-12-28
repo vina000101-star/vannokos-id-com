@@ -1,0 +1,8 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap");
+*{box-sizing:border-box}body{margin:0;background:#060B19;color:#fff;font:15px/1.5 "Plus Jakarta Sans",sans-serif}
+main{max-width:440px;margin:auto;padding:24px 16px}
+.card{background:#111827;border:1px solid #1F2937;border-radius:20px;padding:24px;margin:16px 0}
+input,button{width:100%;font:inherit;padding:12px;margin:6px 0;border-radius:12px;border:1px solid #1F2937;background:#151E30;color:#fff}
+button{background:#2563EB;font-weight:600;cursor:pointer}button:disabled{opacity:.5}
+.alt{background:#151E30}a{color:#3B82F6}[hidden]{display:none}
+pre{overflow:auto;max-height:50vh;font-size:12px;color:#94A3B8}
