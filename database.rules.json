@@ -1,4 +1,0 @@
-{"rules":{
-"users":{"$u":{".read":"auth.uid===$u",".write":"auth.uid===$u"}},
-"wallet":{"$u":{".read":"auth.uid===$u",".write":false}}
-}}
