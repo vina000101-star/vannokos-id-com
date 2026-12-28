@@ -1,7 +1,0 @@
-export default {
-  apiKey: 'AIzaSyCeTO-EP7CoQyFrbEpsc5QF-qW3ST3IGTo',
-  authDomain: 'asentas-4fda5.firebaseapp.com',
-  databaseURL: 'https://asentas-4fda5-default-rtdb.asia-southeast1.firebasedatabase.app',
-  projectId: 'asentas-4fda5',
-  storageBucket: 'asentas-4fda5.appspot.com'
-};
