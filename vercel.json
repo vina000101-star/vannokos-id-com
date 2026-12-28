@@ -1,0 +1,8 @@
+{
+  "functions": { "api/*.php": { "runtime": "vercel-php@0.7.3", "maxDuration": 45 } },
+  "rewrites": [
+    { "source": "/api/mbjebe", "destination": "/api/mbjebe.php" },
+    { "source": "/auth", "destination": "/login.html" },
+    { "source": "/app", "destination": "/profile.html" }
+  ]
+}
