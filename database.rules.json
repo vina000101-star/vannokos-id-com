@@ -1,0 +1,6 @@
+"vannokos": {
+  "$uid": {
+    ".read": "auth != null && auth.uid === $uid",
+    "profil": { ".write": "auth != null && auth.uid === $uid" }
+  }
+}
